@@ -44,6 +44,11 @@
   <img src="resimler/iphone-duo-3.jpg" width="32%" alt="Calendar on iPhone Duo" />
 </p>
 
+### Apple Watch
+<p align="center">
+  <img src="resimler/apple-watch.jpg" width="32%" alt="Remote Control Mode on Apple Watch" />
+</p>
+
 <sub>The movies, series and channels in the screenshots are not real. Their artwork was generated with AI.</sub>
 
 ---
